@@ -1,0 +1,21 @@
+.url-card input {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.url-card a {
+  word-break: break-all;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.added-time {
+  color: #333;
+  font-style: italic;
+  margin-top: 8px;
+  word-wrap: break-word;
+}
+

@@ -1,0 +1,86 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.url-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.url-form input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.url-list {
+  margin-top: 20px;
+}
+
+.url-card {
+  background: #f1f1f1;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  
+  /* 👇 Add these lines */
+  word-wrap: break-word;
+  word-break: break-all;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Optional — ensures even very long text doesn’t overflow horizontally */
+.url-card a {
+  display: inline-block;
+  word-wrap: break-word;
+  word-break: break-all;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.url-card h3 {
+  margin: 0;
+  color: #007bff;
+}
+
+.btn-group {
+  margin-top: 10px;
+}
+
+.btn-group button {
+  margin-right: 10px;
+}
+
+.search-bar {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.search-bar input {
+  width: 70%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+.pagination {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.pagination button {
+  margin: 5px;
+}
+
+.pagination .active {
+  background: #00bcd4;
+}
